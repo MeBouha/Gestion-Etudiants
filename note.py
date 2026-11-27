@@ -12,3 +12,8 @@ notes = []
 
 def ajouter_note(note):
     notes.append(note)
+
+
+def afficher_notes():
+    for note in notes:
+        print(note)

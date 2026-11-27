@@ -13,3 +13,11 @@ etudiants = []
 
 def ajouter_etudiant(etudiant):
     etudiants.append(etudiant)
+
+
+def supprimer_etudiant(id):
+    for etudiant in etudiants:
+        if etudiant.id == id:
+            etudiants.remove(etudiant)
+            return True
+    return False
